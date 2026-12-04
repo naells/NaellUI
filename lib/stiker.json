@@ -1,4 +1,4 @@
-{
+-- [[ {
   "stickers": [
     { "id": "w", "name": "w", "image": "https://i.pinimg.com/736x/c7/4e/5f/c74e5fefdd083a5a56f9000752cf8a82.jpg" },
     { "id": "duhgusti", "name": "duhgusti", "image": "https://i.pinimg.com/736x/fe/bf/00/febf007f6f21c52746222805f82c4e97.jpg" },
@@ -43,3 +43,4 @@
     
   ]
 }
+]]
